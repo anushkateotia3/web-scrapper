@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+database/scraper.db
+exports/quotes.csv
+.env
